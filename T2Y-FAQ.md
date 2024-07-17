@@ -1,6 +1,6 @@
 <p align=center>  </p>
 
-###<p align=center>How to teleport on enemy buster day free</p>
+<p align=center>**How to teleport on enemy buster day free**</p>
 <p align=center> <a href="http://www.youtube.com/watch?feature=player_embedded&v=1I6jBTazCGg1I6jBTazCGg
 " target="_blank"><img src="http://img.youtube.com/vi/1I6jBTazCGg/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a></p>
