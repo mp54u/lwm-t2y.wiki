@@ -11,6 +11,4 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a></p>
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a></p>
 
 # Enemy buster day tips(adding/removing troops from your wall, shields, don't gather in mines)
-<p align=center> <a href="http://www.youtube.com/watch?feature=player_embedded&v=FqcT6Y28Xxs
-" target="_blank"><img src="http://img.youtube.com/vi/FqcT6Y28Xxs/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a></p>
+<p align=center>[![www.youtube.com](http://img.youtube.com/vi/FqcT6Y28Xxs/0.jpg)](http://www.youtube.com/watch?v=FqcT6Y28Xxs)</p>
