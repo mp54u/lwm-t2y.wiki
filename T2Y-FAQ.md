@@ -1,4 +1,4 @@
-<p align=center> **Welcome to T2Y** </p>
+<p align=center>  </p>
 
 # How to teleport on enemy buster day free.
 <p align=center> <a href="http://www.youtube.com/watch?feature=player_embedded&v=1I6jBTazCGg1I6jBTazCGg
