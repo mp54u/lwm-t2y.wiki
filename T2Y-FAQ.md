@@ -6,11 +6,11 @@
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a></p>
 
 # How to teleport Free Season 1 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=wtOTSVNk_dA
+<p align=center> <a href="http://www.youtube.com/watch?feature=player_embedded&v=wtOTSVNk_dA
 " target="_blank"><img src="http://img.youtube.com/vi/wtOTSVNk_dA/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a></p>
 
 # Enemy buster day tips(adding/removing troops from your wall, shields, don't gather in mines)
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=FqcT6Y28Xxs
+<p align=center> <a href="http://www.youtube.com/watch?feature=player_embedded&v=FqcT6Y28Xxs
 " target="_blank"><img src="http://img.youtube.com/vi/FqcT6Y28Xxs/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a></p>
